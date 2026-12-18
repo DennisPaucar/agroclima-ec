@@ -1,0 +1,7 @@
+# Dependencias de la app de Streamlit (Streamlit Community Cloud las instala desde aquí)
+streamlit>=1.40
+pandas>=2.0
+numpy>=1.26
+plotly>=5.20
+folium>=0.17
+streamlit-folium>=0.22

@@ -1,0 +1,9 @@
+cultivo,nombre_cientifico,t_min_abs,t_opt_min,t_opt_max,t_max_abs,lluvia_min_abs,lluvia_opt_min,lluvia_opt_max,lluvia_max_abs,ph_min_abs,ph_opt_min,ph_opt_max,ph_max_abs,alt_min_ec,alt_max_ec,region_tipica
+Papa,Solanum tuberosum,7,15,25,30,300,500,800,2000,4.5,5.0,6.5,8.0,2500,3800,Sierra
+Maíz suave,Zea mays,10,18,33,47,400,600,1200,1800,4.5,5.0,7.0,8.5,2000,3000,Sierra
+Maíz duro,Zea mays,10,18,33,47,400,600,1200,1800,4.5,5.0,7.0,8.5,0,1500,Costa
+Arroz,Oryza sativa,10,20,30,36,1000,1500,2000,4000,4.5,5.5,7.5,8.5,0,500,Costa
+Cacao,Theobroma cacao,10,21,32,38,1000,1500,2500,4000,4.3,5.0,7.5,8.7,0,1000,Costa
+Banano,Musa spp.,8,20,30,38,650,1500,2500,5000,4.5,5.5,7.0,8.0,0,800,Costa
+Café arábigo,Coffea arabica,10,14,28,34,750,1400,2400,4200,4.3,5.5,7.0,8.4,600,2000,Sierra
+Quinua,Chenopodium quinoa,2,10,25,35,250,400,1000,2000,4.5,6.0,8.5,9.0,2500,3800,Sierra

@@ -1,0 +1,233 @@
+canton,cultivo,indice_aptitud,clase,f_temperatura,f_lluvia,f_ph,f_altitud,limitantes,tmed,lluvia_anual,ph
+Babahoyo,Papa,0.0,no apto,0.28,0.13,1.0,0.0,"temperatura, lluvia, altitud",28.6,1849,6.0
+Babahoyo,Maíz suave,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",28.6,1849,6.0
+Babahoyo,Maíz duro,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,28.6,1849,6.0
+Babahoyo,Arroz,1.0,apto,1.0,1.0,1.0,1.0,—,28.6,1849,6.0
+Babahoyo,Cacao,1.0,apto,1.0,1.0,1.0,1.0,—,28.6,1849,6.0
+Babahoyo,Banano,1.0,apto,1.0,1.0,1.0,1.0,—,28.6,1849,6.0
+Babahoyo,Café arábigo,0.0,no apto,0.9,1.0,1.0,0.0,altitud,28.6,1849,6.0
+Babahoyo,Quinua,0.0,no apto,0.64,0.15,1.0,0.0,"lluvia, altitud",28.6,1849,6.0
+Bolívar (Calceta),Papa,0.0,no apto,0.55,0.84,1.0,0.0,"temperatura, altitud",27.3,994,6.0
+Bolívar (Calceta),Maíz suave,0.0,no apto,1.0,1.0,1.0,0.0,altitud,27.3,994,6.0
+Bolívar (Calceta),Maíz duro,1.0,apto,1.0,1.0,1.0,1.0,—,27.3,994,6.0
+Bolívar (Calceta),Arroz,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,27.3,994,6.0
+Bolívar (Calceta),Cacao,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,27.3,994,6.0
+Bolívar (Calceta),Banano,0.4,marginal,1.0,0.4,1.0,1.0,lluvia,27.3,994,6.0
+Bolívar (Calceta),Café arábigo,0.0,no apto,1.0,0.38,1.0,0.0,"lluvia, altitud",27.3,994,6.0
+Bolívar (Calceta),Quinua,0.0,no apto,0.77,1.0,1.0,0.0,altitud,27.3,994,6.0
+Buena Fe,Papa,0.0,no apto,0.49,0.0,1.0,0.0,"temperatura, lluvia, altitud",27.5,2098,6.0
+Buena Fe,Maíz suave,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",27.5,2098,6.0
+Buena Fe,Maíz duro,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,27.5,2098,6.0
+Buena Fe,Arroz,0.95,apto,1.0,0.95,1.0,1.0,—,27.5,2098,6.0
+Buena Fe,Cacao,1.0,apto,1.0,1.0,1.0,1.0,—,27.5,2098,6.0
+Buena Fe,Banano,1.0,apto,1.0,1.0,1.0,1.0,—,27.5,2098,6.0
+Buena Fe,Café arábigo,0.0,no apto,1.0,1.0,1.0,0.0,altitud,27.5,2098,6.0
+Buena Fe,Quinua,0.0,no apto,0.75,0.0,1.0,0.0,"lluvia, altitud",27.5,2098,6.0
+Cayambe,Papa,0.64,apto,0.64,0.89,1.0,1.0,—,12.1,928,5.3
+Cayambe,Maíz suave,0.26,no apto,0.26,1.0,1.0,1.0,temperatura,12.1,928,5.3
+Cayambe,Maíz duro,0.0,no apto,0.26,1.0,1.0,0.0,"temperatura, altitud",12.1,928,5.3
+Cayambe,Arroz,0.0,no apto,0.21,0.0,0.85,0.0,"temperatura, lluvia, altitud",12.1,928,5.3
+Cayambe,Cacao,0.0,no apto,0.19,0.0,1.0,0.0,"temperatura, lluvia, altitud",12.1,928,5.3
+Cayambe,Banano,0.0,no apto,0.34,0.33,0.85,0.0,"temperatura, lluvia, altitud",12.1,928,5.3
+Cayambe,Café arábigo,0.0,no apto,0.53,0.27,0.87,0.0,"temperatura, lluvia, altitud",12.1,928,5.3
+Cayambe,Quinua,0.57,marginal,1.0,1.0,0.57,1.0,pH,12.1,928,5.3
+Chone,Papa,0.0,no apto,0.71,0.55,1.0,0.0,"lluvia, altitud",26.4,1341,6.0
+Chone,Maíz suave,0.0,no apto,1.0,0.77,1.0,0.0,altitud,26.4,1341,6.0
+Chone,Maíz duro,0.77,apto,1.0,0.77,1.0,1.0,—,26.4,1341,6.0
+Chone,Arroz,0.68,apto,1.0,0.68,1.0,1.0,—,26.4,1341,6.0
+Chone,Cacao,0.68,apto,1.0,0.68,1.0,1.0,—,26.4,1341,6.0
+Chone,Banano,0.81,apto,1.0,0.81,1.0,1.0,—,26.4,1341,6.0
+Chone,Café arábigo,0.0,no apto,1.0,0.91,1.0,0.0,altitud,26.4,1341,6.0
+Chone,Quinua,0.0,no apto,0.86,0.66,1.0,0.0,altitud,26.4,1341,6.0
+El Carmen,Papa,0.0,no apto,0.83,0.0,1.0,0.0,"lluvia, altitud",25.8,2489,6.0
+El Carmen,Maíz suave,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",25.8,2489,6.0
+El Carmen,Maíz duro,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,25.8,2489,6.0
+El Carmen,Arroz,0.76,apto,1.0,0.76,1.0,1.0,—,25.8,2489,6.0
+El Carmen,Cacao,1.0,apto,1.0,1.0,1.0,1.0,—,25.8,2489,6.0
+El Carmen,Banano,1.0,apto,1.0,1.0,1.0,1.0,—,25.8,2489,6.0
+El Carmen,Café arábigo,0.0,no apto,1.0,0.95,1.0,0.0,altitud,25.8,2489,6.0
+El Carmen,Quinua,0.0,no apto,0.92,0.0,1.0,0.0,"lluvia, altitud",25.8,2489,6.0
+Jipijapa,Papa,0.0,no apto,1.0,1.0,1.0,0.0,altitud,23.8,662,6.0
+Jipijapa,Maíz suave,0.0,no apto,1.0,1.0,1.0,0.0,altitud,23.8,662,6.0
+Jipijapa,Maíz duro,1.0,apto,1.0,1.0,1.0,1.0,—,23.8,662,6.0
+Jipijapa,Arroz,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,23.8,662,6.0
+Jipijapa,Cacao,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,23.8,662,6.0
+Jipijapa,Banano,0.01,no apto,1.0,0.01,1.0,1.0,lluvia,23.8,662,6.0
+Jipijapa,Café arábigo,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",23.8,662,6.0
+Jipijapa,Quinua,0.0,no apto,1.0,1.0,1.0,0.0,altitud,23.8,662,6.0
+Manta,Papa,0.0,no apto,0.92,0.0,1.0,0.0,"lluvia, altitud",25.4,160,6.0
+Manta,Maíz suave,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",25.4,160,6.0
+Manta,Maíz duro,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,25.4,160,6.0
+Manta,Arroz,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,25.4,160,6.0
+Manta,Cacao,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,25.4,160,6.0
+Manta,Banano,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,25.4,160,6.0
+Manta,Café arábigo,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",25.4,160,6.0
+Manta,Quinua,0.0,no apto,0.96,0.0,1.0,0.0,"lluvia, altitud",25.4,160,6.0
+Mejía (Machachi),Papa,0.55,marginal,0.55,0.76,1.0,1.0,temperatura,11.4,1088,5.3
+Mejía (Machachi),Maíz suave,0.18,no apto,0.18,1.0,1.0,1.0,temperatura,11.4,1088,5.3
+Mejía (Machachi),Maíz duro,0.0,no apto,0.18,1.0,1.0,0.0,"temperatura, altitud",11.4,1088,5.3
+Mejía (Machachi),Arroz,0.0,no apto,0.14,0.18,0.85,0.0,"temperatura, lluvia, altitud",11.4,1088,5.3
+Mejía (Machachi),Cacao,0.0,no apto,0.13,0.18,1.0,0.0,"temperatura, lluvia, altitud",11.4,1088,5.3
+Mejía (Machachi),Banano,0.0,no apto,0.28,0.52,0.85,0.0,"temperatura, lluvia, altitud",11.4,1088,5.3
+Mejía (Machachi),Café arábigo,0.0,no apto,0.35,0.52,0.87,0.0,"temperatura, lluvia, altitud",11.4,1088,5.3
+Mejía (Machachi),Quinua,0.57,marginal,1.0,0.91,0.57,1.0,pH,11.4,1088,5.3
+Mocache,Papa,0.0,no apto,0.43,0.1,1.0,0.0,"temperatura, lluvia, altitud",27.9,1882,6.0
+Mocache,Maíz suave,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",27.9,1882,6.0
+Mocache,Maíz duro,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,27.9,1882,6.0
+Mocache,Arroz,1.0,apto,1.0,1.0,1.0,1.0,—,27.9,1882,6.0
+Mocache,Cacao,1.0,apto,1.0,1.0,1.0,1.0,—,27.9,1882,6.0
+Mocache,Banano,1.0,apto,1.0,1.0,1.0,1.0,—,27.9,1882,6.0
+Mocache,Café arábigo,0.0,no apto,1.0,1.0,1.0,0.0,altitud,27.9,1882,6.0
+Mocache,Quinua,0.0,no apto,0.71,0.12,1.0,0.0,"lluvia, altitud",27.9,1882,6.0
+Montalvo,Papa,0.0,no apto,0.33,0.22,1.0,0.0,"temperatura, lluvia, altitud",28.4,1733,6.1
+Montalvo,Maíz suave,0.0,no apto,1.0,0.11,1.0,0.0,"lluvia, altitud",28.4,1733,6.1
+Montalvo,Maíz duro,0.11,no apto,1.0,0.11,1.0,1.0,lluvia,28.4,1733,6.1
+Montalvo,Arroz,1.0,apto,1.0,1.0,1.0,1.0,—,28.4,1733,6.1
+Montalvo,Cacao,1.0,apto,1.0,1.0,1.0,1.0,—,28.4,1733,6.1
+Montalvo,Banano,1.0,apto,1.0,1.0,1.0,1.0,—,28.4,1733,6.1
+Montalvo,Café arábigo,0.0,no apto,0.94,1.0,1.0,0.0,altitud,28.4,1733,6.1
+Montalvo,Quinua,0.0,no apto,0.66,0.27,1.0,0.0,"lluvia, altitud",28.4,1733,6.1
+Palenque,Papa,0.0,no apto,0.42,0.31,1.0,0.0,"temperatura, lluvia, altitud",27.9,1626,6.0
+Palenque,Maíz suave,0.0,no apto,1.0,0.29,1.0,0.0,"lluvia, altitud",27.9,1626,6.0
+Palenque,Maíz duro,0.29,no apto,1.0,0.29,1.0,1.0,lluvia,27.9,1626,6.0
+Palenque,Arroz,1.0,apto,1.0,1.0,1.0,1.0,—,27.9,1626,6.0
+Palenque,Cacao,1.0,apto,1.0,1.0,1.0,1.0,—,27.9,1626,6.0
+Palenque,Banano,1.0,apto,1.0,1.0,1.0,1.0,—,27.9,1626,6.0
+Palenque,Café arábigo,0.0,no apto,1.0,1.0,1.0,0.0,altitud,27.9,1626,6.0
+Palenque,Quinua,0.0,no apto,0.71,0.37,0.97,0.0,"lluvia, altitud",27.9,1626,6.0
+Pedro Moncayo (Tabacundo),Papa,0.61,apto,0.61,1.0,1.0,1.0,—,11.8,705,6.4
+Pedro Moncayo (Tabacundo),Maíz suave,0.23,no apto,0.23,1.0,1.0,1.0,temperatura,11.8,705,6.4
+Pedro Moncayo (Tabacundo),Maíz duro,0.0,no apto,0.23,1.0,1.0,0.0,"temperatura, altitud",11.8,705,6.4
+Pedro Moncayo (Tabacundo),Arroz,0.0,no apto,0.18,0.0,1.0,0.0,"temperatura, lluvia, altitud",11.8,705,6.4
+Pedro Moncayo (Tabacundo),Cacao,0.0,no apto,0.17,0.0,1.0,0.0,"temperatura, lluvia, altitud",11.8,705,6.4
+Pedro Moncayo (Tabacundo),Banano,0.0,no apto,0.32,0.06,1.0,0.0,"temperatura, lluvia, altitud",11.8,705,6.4
+Pedro Moncayo (Tabacundo),Café arábigo,0.0,no apto,0.46,0.0,1.0,0.0,"temperatura, lluvia, altitud",11.8,705,6.4
+Pedro Moncayo (Tabacundo),Quinua,1.0,apto,1.0,1.0,1.0,1.0,—,11.8,705,6.4
+Pedro Vicente Maldonado,Papa,0.0,no apto,0.88,0.0,1.0,0.0,"lluvia, altitud",25.6,2472,5.4
+Pedro Vicente Maldonado,Maíz suave,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",25.6,2472,5.4
+Pedro Vicente Maldonado,Maíz duro,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,25.6,2472,5.4
+Pedro Vicente Maldonado,Arroz,0.0,no apto,1.0,0.76,0.9,0.0,altitud,25.6,2472,5.4
+Pedro Vicente Maldonado,Cacao,1.0,apto,1.0,1.0,1.0,1.0,—,25.6,2472,5.4
+Pedro Vicente Maldonado,Banano,0.9,apto,1.0,1.0,0.9,1.0,—,25.6,2472,5.4
+Pedro Vicente Maldonado,Café arábigo,0.92,apto,1.0,0.96,0.92,1.0,—,25.6,2472,5.4
+Pedro Vicente Maldonado,Quinua,0.0,no apto,0.94,0.0,0.6,0.0,"lluvia, altitud",25.6,2472,5.4
+Portoviejo,Papa,0.0,no apto,0.97,1.0,1.0,0.0,altitud,25.1,563,6.0
+Portoviejo,Maíz suave,0.0,no apto,1.0,0.81,1.0,0.0,altitud,25.1,563,6.0
+Portoviejo,Maíz duro,0.81,apto,1.0,0.81,1.0,1.0,—,25.1,563,6.0
+Portoviejo,Arroz,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,25.1,563,6.0
+Portoviejo,Cacao,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,25.1,563,6.0
+Portoviejo,Banano,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,25.1,563,6.0
+Portoviejo,Café arábigo,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",25.1,563,6.0
+Portoviejo,Quinua,0.0,no apto,0.99,1.0,1.0,0.0,altitud,25.1,563,6.0
+Pueblo Viejo,Papa,0.0,no apto,0.28,0.14,1.0,0.0,"temperatura, lluvia, altitud",28.6,1829,6.0
+Pueblo Viejo,Maíz suave,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",28.6,1829,6.0
+Pueblo Viejo,Maíz duro,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,28.6,1829,6.0
+Pueblo Viejo,Arroz,1.0,apto,1.0,1.0,1.0,1.0,—,28.6,1829,6.0
+Pueblo Viejo,Cacao,1.0,apto,1.0,1.0,1.0,1.0,—,28.6,1829,6.0
+Pueblo Viejo,Banano,1.0,apto,1.0,1.0,1.0,1.0,—,28.6,1829,6.0
+Pueblo Viejo,Café arábigo,0.0,no apto,0.9,1.0,1.0,0.0,altitud,28.6,1829,6.0
+Pueblo Viejo,Quinua,0.0,no apto,0.64,0.17,1.0,0.0,"lluvia, altitud",28.6,1829,6.0
+Puerto Quito,Papa,0.0,no apto,0.79,0.0,1.0,0.0,"lluvia, altitud",26.0,2587,5.3
+Puerto Quito,Maíz suave,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",26.0,2587,5.3
+Puerto Quito,Maíz duro,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,26.0,2587,5.3
+Puerto Quito,Arroz,0.71,apto,1.0,0.71,0.8,1.0,—,26.0,2587,5.3
+Puerto Quito,Cacao,0.94,apto,1.0,0.94,1.0,1.0,—,26.0,2587,5.3
+Puerto Quito,Banano,0.8,apto,1.0,0.97,0.8,1.0,—,26.0,2587,5.3
+Puerto Quito,Café arábigo,0.0,no apto,1.0,0.9,0.83,0.0,altitud,26.0,2587,5.3
+Puerto Quito,Quinua,0.0,no apto,0.9,0.0,0.53,0.0,"lluvia, pH, altitud",26.0,2587,5.3
+Quevedo,Papa,0.0,no apto,0.46,0.0,1.0,0.0,"temperatura, lluvia, altitud",27.7,2146,6.0
+Quevedo,Maíz suave,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",27.7,2146,6.0
+Quevedo,Maíz duro,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,27.7,2146,6.0
+Quevedo,Arroz,0.93,apto,1.0,0.93,1.0,1.0,—,27.7,2146,6.0
+Quevedo,Cacao,1.0,apto,1.0,1.0,1.0,1.0,—,27.7,2146,6.0
+Quevedo,Banano,1.0,apto,1.0,1.0,1.0,1.0,—,27.7,2146,6.0
+Quevedo,Café arábigo,0.0,no apto,1.0,1.0,1.0,0.0,altitud,27.7,2146,6.0
+Quevedo,Quinua,0.0,no apto,0.73,0.0,1.0,0.0,"lluvia, altitud",27.7,2146,6.0
+Quito,Papa,0.52,marginal,0.52,0.55,1.0,1.0,"temperatura, lluvia",11.1,1341,5.3
+Quito,Maíz suave,0.14,no apto,0.14,0.76,1.0,1.0,temperatura,11.1,1341,5.3
+Quito,Maíz duro,0.0,no apto,0.14,0.76,1.0,0.0,"temperatura, altitud",11.1,1341,5.3
+Quito,Arroz,0.0,no apto,0.11,0.68,0.85,0.0,"temperatura, altitud",11.1,1341,5.3
+Quito,Cacao,0.0,no apto,0.1,0.68,1.0,0.0,"temperatura, altitud",11.1,1341,5.3
+Quito,Banano,0.0,no apto,0.26,0.81,0.85,0.0,"temperatura, altitud",11.1,1341,5.3
+Quito,Café arábigo,0.0,no apto,0.28,0.91,0.87,0.0,"temperatura, altitud",11.1,1341,5.3
+Quito,Quinua,0.57,marginal,1.0,0.66,0.57,1.0,pH,11.1,1341,5.3
+Rocafuerte,Papa,0.0,no apto,0.94,0.45,1.0,0.0,"lluvia, altitud",25.3,390,6.0
+Rocafuerte,Maíz suave,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",25.3,390,6.0
+Rocafuerte,Maíz duro,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,25.3,390,6.0
+Rocafuerte,Arroz,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,25.3,390,6.0
+Rocafuerte,Cacao,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,25.3,390,6.0
+Rocafuerte,Banano,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,25.3,390,6.0
+Rocafuerte,Café arábigo,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",25.3,390,6.0
+Rocafuerte,Quinua,0.0,no apto,0.97,0.93,1.0,0.0,altitud,25.3,390,6.0
+Rumiñahui (Sangolquí),Papa,0.43,marginal,0.91,0.43,1.0,1.0,lluvia,14.3,1485,5.3
+Rumiñahui (Sangolquí),Maíz suave,0.53,marginal,0.54,0.53,1.0,1.0,"temperatura, lluvia",14.3,1485,5.3
+Rumiñahui (Sangolquí),Maíz duro,0.0,no apto,0.54,0.53,1.0,0.0,"temperatura, lluvia, altitud",14.3,1485,5.3
+Rumiñahui (Sangolquí),Arroz,0.0,no apto,0.43,0.97,0.85,0.0,"temperatura, altitud",14.3,1485,5.3
+Rumiñahui (Sangolquí),Cacao,0.0,no apto,0.39,0.97,1.0,0.0,"temperatura, altitud",14.3,1485,5.3
+Rumiñahui (Sangolquí),Banano,0.0,no apto,0.53,0.98,0.85,0.0,"temperatura, altitud",14.3,1485,5.3
+Rumiñahui (Sangolquí),Café arábigo,0.0,no apto,1.0,1.0,0.87,0.0,altitud,14.3,1485,5.3
+Rumiñahui (Sangolquí),Quinua,0.52,marginal,1.0,0.52,0.57,1.0,"lluvia, pH",14.3,1485,5.3
+San Miguel de los Bancos,Papa,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",22.2,2100,5.2
+San Miguel de los Bancos,Maíz suave,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",22.2,2100,5.2
+San Miguel de los Bancos,Maíz duro,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,22.2,2100,5.2
+San Miguel de los Bancos,Arroz,0.0,no apto,1.0,0.95,0.68,0.0,altitud,22.2,2100,5.2
+San Miguel de los Bancos,Cacao,0.0,no apto,1.0,1.0,1.0,0.0,altitud,22.2,2100,5.2
+San Miguel de los Bancos,Banano,0.0,no apto,1.0,1.0,0.68,0.0,altitud,22.2,2100,5.2
+San Miguel de los Bancos,Café arábigo,0.74,apto,1.0,1.0,0.74,1.0,—,22.2,2100,5.2
+San Miguel de los Bancos,Quinua,0.0,no apto,1.0,0.0,0.46,0.0,"lluvia, pH, altitud",22.2,2100,5.2
+Santa Ana,Papa,0.0,no apto,0.99,0.81,1.0,0.0,altitud,25.1,1030,6.0
+Santa Ana,Maíz suave,0.0,no apto,1.0,1.0,1.0,0.0,altitud,25.1,1030,6.0
+Santa Ana,Maíz duro,1.0,apto,1.0,1.0,1.0,1.0,—,25.1,1030,6.0
+Santa Ana,Arroz,0.06,no apto,1.0,0.06,1.0,1.0,lluvia,25.1,1030,6.0
+Santa Ana,Cacao,0.06,no apto,1.0,0.06,1.0,1.0,lluvia,25.1,1030,6.0
+Santa Ana,Banano,0.45,marginal,1.0,0.45,1.0,1.0,lluvia,25.1,1030,6.0
+Santa Ana,Café arábigo,0.0,no apto,1.0,0.43,1.0,0.0,"lluvia, altitud",25.1,1030,6.0
+Santa Ana,Quinua,0.0,no apto,0.99,0.97,1.0,0.0,altitud,25.1,1030,6.0
+Sucre (Bahía de Caráquez),Papa,0.0,no apto,1.0,1.0,1.0,0.0,altitud,24.9,570,6.0
+Sucre (Bahía de Caráquez),Maíz suave,0.0,no apto,1.0,0.85,1.0,0.0,altitud,24.9,570,6.0
+Sucre (Bahía de Caráquez),Maíz duro,0.85,apto,1.0,0.85,1.0,1.0,—,24.9,570,6.0
+Sucre (Bahía de Caráquez),Arroz,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,24.9,570,6.0
+Sucre (Bahía de Caráquez),Cacao,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,24.9,570,6.0
+Sucre (Bahía de Caráquez),Banano,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,24.9,570,6.0
+Sucre (Bahía de Caráquez),Café arábigo,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",24.9,570,6.0
+Sucre (Bahía de Caráquez),Quinua,0.0,no apto,1.0,1.0,1.0,0.0,altitud,24.9,570,6.0
+Tosagua,Papa,0.0,no apto,0.56,0.99,1.0,0.0,"temperatura, altitud",27.2,817,6.0
+Tosagua,Maíz suave,0.0,no apto,1.0,1.0,1.0,0.0,altitud,27.2,817,6.0
+Tosagua,Maíz duro,1.0,apto,1.0,1.0,1.0,1.0,—,27.2,817,6.0
+Tosagua,Arroz,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,27.2,817,6.0
+Tosagua,Cacao,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,27.2,817,6.0
+Tosagua,Banano,0.2,no apto,1.0,0.2,1.0,1.0,lluvia,27.2,817,6.0
+Tosagua,Café arábigo,0.0,no apto,1.0,0.1,1.0,0.0,"lluvia, altitud",27.2,817,6.0
+Tosagua,Quinua,0.0,no apto,0.78,1.0,1.0,0.0,altitud,27.2,817,6.0
+Urdaneta (Catarama),Papa,0.0,no apto,0.28,0.18,1.0,0.0,"temperatura, lluvia, altitud",28.6,1788,6.0
+Urdaneta (Catarama),Maíz suave,0.0,no apto,1.0,0.02,1.0,0.0,"lluvia, altitud",28.6,1788,6.0
+Urdaneta (Catarama),Maíz duro,0.02,no apto,1.0,0.02,1.0,1.0,lluvia,28.6,1788,6.0
+Urdaneta (Catarama),Arroz,1.0,apto,1.0,1.0,1.0,1.0,—,28.6,1788,6.0
+Urdaneta (Catarama),Cacao,1.0,apto,1.0,1.0,1.0,1.0,—,28.6,1788,6.0
+Urdaneta (Catarama),Banano,1.0,apto,1.0,1.0,1.0,1.0,—,28.6,1788,6.0
+Urdaneta (Catarama),Café arábigo,0.0,no apto,0.9,1.0,1.0,0.0,altitud,28.6,1788,6.0
+Urdaneta (Catarama),Quinua,0.0,no apto,0.64,0.21,1.0,0.0,"lluvia, altitud",28.6,1788,6.0
+Valencia,Papa,0.0,no apto,0.52,0.0,1.0,0.0,"temperatura, lluvia, altitud",27.4,2062,6.0
+Valencia,Maíz suave,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",27.4,2062,6.0
+Valencia,Maíz duro,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,27.4,2062,6.0
+Valencia,Arroz,0.97,apto,1.0,0.97,1.0,1.0,—,27.4,2062,6.0
+Valencia,Cacao,1.0,apto,1.0,1.0,1.0,1.0,—,27.4,2062,6.0
+Valencia,Banano,1.0,apto,1.0,1.0,1.0,1.0,—,27.4,2062,6.0
+Valencia,Café arábigo,0.0,no apto,1.0,1.0,1.0,0.0,altitud,27.4,2062,6.0
+Valencia,Quinua,0.0,no apto,0.76,0.0,1.0,0.0,"lluvia, altitud",27.4,2062,6.0
+Ventanas,Papa,0.0,no apto,0.29,0.08,1.0,0.0,"temperatura, lluvia, altitud",28.6,1907,6.0
+Ventanas,Maíz suave,0.0,no apto,1.0,0.0,1.0,0.0,"lluvia, altitud",28.6,1907,6.0
+Ventanas,Maíz duro,0.0,no apto,1.0,0.0,1.0,1.0,lluvia,28.6,1907,6.0
+Ventanas,Arroz,1.0,apto,1.0,1.0,1.0,1.0,—,28.6,1907,6.0
+Ventanas,Cacao,1.0,apto,1.0,1.0,1.0,1.0,—,28.6,1907,6.0
+Ventanas,Banano,1.0,apto,1.0,1.0,1.0,1.0,—,28.6,1907,6.0
+Ventanas,Café arábigo,0.0,no apto,0.91,1.0,1.0,0.0,altitud,28.6,1907,6.0
+Ventanas,Quinua,0.0,no apto,0.64,0.09,1.0,0.0,"lluvia, altitud",28.6,1907,6.0
+Vinces,Papa,0.0,no apto,0.42,0.38,1.0,0.0,"temperatura, lluvia, altitud",27.9,1543,6.0
+Vinces,Maíz suave,0.0,no apto,1.0,0.43,1.0,0.0,"lluvia, altitud",27.9,1543,6.0
+Vinces,Maíz duro,0.43,marginal,1.0,0.43,1.0,1.0,lluvia,27.9,1543,6.0
+Vinces,Arroz,1.0,apto,1.0,1.0,1.0,1.0,—,27.9,1543,6.0
+Vinces,Cacao,1.0,apto,1.0,1.0,1.0,1.0,—,27.9,1543,6.0
+Vinces,Banano,1.0,apto,1.0,1.0,1.0,1.0,—,27.9,1543,6.0
+Vinces,Café arábigo,0.0,no apto,1.0,1.0,1.0,0.0,altitud,27.9,1543,6.0
+Vinces,Quinua,0.0,no apto,0.71,0.46,1.0,0.0,"lluvia, altitud",27.9,1543,6.0

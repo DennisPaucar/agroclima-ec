@@ -1,0 +1,41 @@
+tipo_riesgo,nivel,cultivo,etapa,recomendacion,fuente_a_validar
+exceso,medio,Todos,Todas,Limpiar canales y drenajes de la finca antes de las lluvias fuertes.,Guías técnicas MAG / INIAP
+exceso,alto,Todos,Todas,Revisar el boletín de la SNGR y del INAMHI y preparar un plan de evacuación de animales e insumos.,SNGR / INAMHI
+exceso,alto,Todos,Siembra,Posponer la siembra hasta que baje el riesgo de anegamiento; la semilla se pudre en suelo saturado.,Guías técnicas MAG / INIAP
+exceso,medio,Todos,Desarrollo,Evitar aplicar fertilizante nitrogenado antes de lluvias fuertes porque se pierde por lavado.,FAO – manejo de nutrientes
+exceso,alto,Arroz,Siembra,Reforzar muros y bordes de las piscinas y asegurar salidas de agua para evitar el desborde.,Guía del cultivo de arroz INIAP
+exceso,alto,Arroz,Cosecha,Adelantar la cosecha si el grano está en madurez fisiológica para evitar el volcamiento y el brotado.,Guía del cultivo de arroz INIAP
+exceso,medio,Arroz,Desarrollo,Vigilar la piricularia y el manchado del grano; la humedad alta favorece los hongos.,Guía del cultivo de arroz INIAP
+exceso,alto,Maíz duro,Siembra,Sembrar en camellones o lotes altos y con buen drenaje.,Guía del cultivo de maíz INIAP
+exceso,medio,Maíz duro,Desarrollo,Monitorear la mancha de asfalto y el gusano cogollero tras las lluvias.,Guía del cultivo de maíz INIAP
+exceso,alto,Maíz duro,Cosecha,Cosechar en cuanto el grano tenga humedad adecuada y secar pronto para evitar aflatoxinas.,FAO – poscosecha de granos
+exceso,medio,Cacao,Todas,Retirar las mazorcas enfermas cada semana para reducir la moniliasis y la escoba de bruja.,Guía del cultivo de cacao INIAP
+exceso,alto,Cacao,Todas,Abrir drenajes y regular la sombra para bajar la humedad dentro de la plantación.,Guía del cultivo de cacao INIAP
+exceso,alto,Cacao,Cosecha,Fermentar y secar el grano bajo techo; no dejar mazorcas cosechadas en el campo con lluvia.,Guía del cultivo de cacao INIAP
+exceso,medio,Banano,Todas,Intensificar el control de la Sigatoka negra (deshoje sanitario) porque la lluvia la acelera.,Guías técnicas MAG / AGROCALIDAD
+exceso,alto,Banano,Todas,Mantener limpios los canales terciarios; más de 48 horas de anegamiento dañan las raíces.,Guías técnicas MAG
+exceso,medio,Papa,Desarrollo,Aplicar control preventivo de la lancha (tizón tardío) y vigilar el follaje cada 5–7 días.,Guía del cultivo de papa INIAP
+exceso,alto,Papa,Desarrollo,Aporcar alto y abrir zanjas de desagüe; la lancha avanza muy rápido con lluvia continua.,Guía del cultivo de papa INIAP
+exceso,alto,Papa,Cosecha,Cosechar en días secos y no dejar tubérculos expuestos para evitar pudriciones.,Guía del cultivo de papa INIAP
+exceso,medio,Maíz suave,Floración,Vigilar enfermedades de la mazorca; la lluvia en floración afecta la polinización.,Guía del cultivo de maíz INIAP
+exceso,alto,Café arábigo,Todas,Reforzar las barreras vivas y las zanjas de infiltración para evitar la erosión en ladera.,Guías técnicas MAG
+exceso,medio,Café arábigo,Desarrollo,Monitorear la roya y el ojo de gallo con la humedad alta.,Guías técnicas MAG / INIAP
+exceso,alto,Quinua,Cosecha,Cosechar en cuanto madure; la lluvia hace germinar el grano en la panoja.,Guía del cultivo de quinua INIAP
+exceso,medio,Quinua,Desarrollo,Vigilar el mildiu y mejorar el drenaje del lote.,Guía del cultivo de quinua INIAP
+deficit,medio,Todos,Todas,Revisar el sistema de riego y programar los turnos de agua.,FAO – riego (Estudio 56)
+deficit,alto,Todos,Todas,Priorizar el agua para los lotes en floración y llenado de grano; son las etapas más sensibles.,FAO – respuesta del rendimiento al agua (Estudio 66)
+deficit,medio,Todos,Siembra,Esperar a tener humedad suficiente en el suelo antes de sembrar o sembrar con riego asegurado.,Guías técnicas MAG / INIAP
+deficit,alto,Todos,Siembra,Considerar variedades de ciclo corto o tolerantes a la sequía.,Guías técnicas INIAP
+deficit,medio,Todos,Desarrollo,Usar cobertura (mulch) o rastrojo para conservar la humedad del suelo.,FAO – agricultura de conservación
+deficit,alto,Arroz,Desarrollo,Mantener la lámina de agua en las etapas de primordio y floración; recortar en otras etapas.,Guía del cultivo de arroz INIAP
+deficit,alto,Maíz duro,Floración,Regar en floración y llenado; un estrés hídrico allí reduce mucho el rendimiento.,FAO – respuesta del rendimiento al agua (Estudio 66)
+deficit,medio,Maíz duro,Desarrollo,Controlar malezas que compiten por el agua.,Guía del cultivo de maíz INIAP
+deficit,alto,Cacao,Todas,Regar las plantas jóvenes y mantener la sombra temporal para reducir el estrés.,Guía del cultivo de cacao INIAP
+deficit,medio,Cacao,Floración,Vigilar la caída de flores y frutos pequeños por falta de agua.,Guía del cultivo de cacao INIAP
+deficit,alto,Banano,Todas,Asegurar riego frecuente; el banano necesita agua constante para el llenado del racimo.,Guías técnicas MAG
+deficit,medio,Papa,Desarrollo,Regar en la tuberización y vigilar la polilla de la papa que aumenta en épocas secas.,Guía del cultivo de papa INIAP
+deficit,alto,Papa,Siembra,Retrasar la siembra o sembrar con riego; sin humedad la emergencia es desigual.,Guía del cultivo de papa INIAP
+deficit,medio,Maíz suave,Floración,Regar si es posible; la sequía en floración causa mazorcas mal llenadas.,Guía del cultivo de maíz INIAP
+deficit,alto,Café arábigo,Floración,Riego de auxilio y mantenimiento de la sombra para proteger la floración.,Guías técnicas MAG
+deficit,medio,Quinua,Todas,La quinua tolera la sequía; vigilar sobre todo la floración.,Guía del cultivo de quinua INIAP
+ninguno,bajo,Todos,Todas,Sin alerta: seguir el calendario normal de labores y monitoreo.,—

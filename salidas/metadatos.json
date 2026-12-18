@@ -1,0 +1,47 @@
+{
+  "modo": "real",
+  "fuente_lluvia": "CHIRPS (GEE)",
+  "fecha_emision": "2026-12-11",
+  "ventana_pronostico": "14–28 días",
+  "mejor_modelo": "LSTM",
+  "variables": [
+    "lluvia_7d",
+    "lluvia_14d",
+    "lluvia_30d",
+    "lluvia_60d",
+    "lluvia_90d",
+    "dias_lluvia_30d",
+    "lluvia_max_30d",
+    "anomalia_lluvia_30d",
+    "lluvia_30d_lag30",
+    "lluvia_30d_lag60",
+    "tmax_7d",
+    "tmin_7d",
+    "tmax_30d",
+    "tmin_30d",
+    "hr_7d",
+    "hr_30d",
+    "oni",
+    "oni_cambio_3m",
+    "mes_sin",
+    "mes_cos",
+    "clim_lluvia_futura",
+    "altitud_m",
+    "es_costa",
+    "ph",
+    "arcilla",
+    "arena",
+    "carbono"
+  ],
+  "periodos": {
+    "entrenamiento": "2010–2021",
+    "validacion": "2022",
+    "prueba": "2023–2026-11-16"
+  },
+  "n_muestras": {
+    "entrenamiento": 17661,
+    "validacion": 1392,
+    "prueba": 5887
+  },
+  "generado": "2026-12-18T12:49"
+}

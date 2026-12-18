@@ -1,0 +1,13 @@
+# Para correr el notebook fuera de Colab (Colab ya trae la mayoría)
+pandas
+numpy
+matplotlib
+seaborn
+requests
+scikit-learn
+xgboost
+tensorflow
+shap
+imbalanced-learn
+joblib
+earthengine-api
